@@ -242,11 +242,16 @@ strong{font-weight:700;color:var(--navy)}
 .svc .go{position:static;opacity:1;display:inline-flex;gap:8px;align-items:center;font-weight:700;font-size:.9rem;color:var(--navy);margin-top:auto;padding-top:20px}
 .svc .go .ic{transition:transform .4s var(--ease)}
 .svc-in:hover .go .ic{transform:translateX(5px)}
-.tribs-svg{display:none;width:100%;height:150px;margin-top:-4px;overflow:visible}
+/* the streams start just under the section subtitle (eats into .shead's bottom margin) and end on the card tops */
+.tribs-svg{display:none;width:100%;height:130px;margin:-40px 0 -2px;overflow:visible;position:relative;z-index:0}
+.tribs .svc-grid{position:relative;z-index:1}
 @media(min-width:1000px){.tribs-svg{display:block}.svc-grid{grid-template-columns:repeat(4,1fr)}}
-.trib,.trunk{fill:none;stroke-width:2.4;stroke-linecap:round;vector-effect:non-scaling-stroke;stroke-dasharray:1;stroke-dashoffset:1}
+.trib,.trunk{fill:none;stroke-width:2.4;stroke-linecap:round;vector-effect:non-scaling-stroke;stroke-dasharray:2;stroke-dashoffset:2}
+/* dash is 2x pathLength: with non-scaling-stroke and a stretched viewBox, a 1x dash would leave the ends undrawn */
 .trib.t0{stroke:var(--navy)}.trib.t1{stroke:var(--mid)}.trib.t2{stroke:var(--light)}.trib.t3{stroke:var(--mid)}.trunk{stroke:var(--navy)}
-.tribs.in .trib,.tribs.in .trunk{stroke-dashoffset:0;transition:stroke-dashoffset 2.2s var(--ease) .3s}
+.tribs.in .trib,.tribs.in .trunk{stroke-dashoffset:0}
+.tribs.in .trunk{transition:stroke-dashoffset .5s linear .2s}
+.tribs.in .trib{transition:stroke-dashoffset 1.8s var(--ease) .65s}
 html:not(.js) .trib,html:not(.js) .trunk{stroke-dashoffset:0}
 
 /* philosophy stops */

@@ -12,7 +12,11 @@ type TributariesProps = {
   className?: string;
 };
 
-/** N cards whose streams (SVG, from 1000px) draw down and join into one trunk when scrolled into view. */
+/**
+ * N cards fed by one stream: a short trunk starts just below the section subtitle and splits into one
+ * branch per card, each flowing down into the top of its card (SVG, from 1000px). The trunk draws first,
+ * then the branches, when scrolled into view.
+ */
 export function Tributaries({ children, count = 4, className }: TributariesProps) {
   const ref = useRef<HTMLDivElement>(null);
   const [on, setOn] = useState(false);
@@ -26,13 +30,13 @@ export function Tributaries({ children, count = 4, className }: TributariesProps
   const xs = Array.from({ length: count }, (_, i) => Math.round(((i + 0.5) / count) * 1000));
   return (
     <div ref={ref} className={cn("tribs", on && "in", className)} style={{ "--cols": count } as React.CSSProperties}>
-      <div className="svc-grid">{children}</div>
-      <svg className="tribs-svg" viewBox="0 0 1000 150" preserveAspectRatio="none" aria-hidden="true">
+      <svg className="tribs-svg" viewBox="0 0 1000 130" preserveAspectRatio="none" aria-hidden="true">
+        <path className="trunk" pathLength={1} d="M500,0 L500,24" />
         {xs.map((x, k) => (
-          <path key={k} className={`trib t${k % 4}`} pathLength={1} d={`M${x},0 C${x},70 500,60 500,140`} />
+          <path key={k} className={`trib t${k % 4}`} pathLength={1} d={`M500,24 C500,84 ${x},70 ${x},130`} />
         ))}
-        <path className="trunk" pathLength={1} d="M500,140 L500,150" />
       </svg>
+      <div className="svc-grid">{children}</div>
     </div>
   );
 }
