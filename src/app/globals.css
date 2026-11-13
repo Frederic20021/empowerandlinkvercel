@@ -341,7 +341,7 @@ html:not(.js) .trib,html:not(.js) .trunk{stroke-dashoffset:0}
 .flogo img{height:38px;width:auto}
 .fname{line-height:1.7;margin-bottom:10px}.fname b{color:#fff;font-size:1.05rem}
 .ftag{line-height:1.8;font-size:.86rem;margin-top:4px}
-.fcol h3{font:700 .85rem/1 var(--f-body);letter-spacing:.16em;color:var(--light);margin-bottom:16px}
+.fcol h3{font:700 1.3rem var(--f-body);letter-spacing:.16em;color:var(--light);margin-bottom:16px}
 .fcol li+li{margin-top:10px}
 .fcol a{text-decoration:none;transition:color .3s}.fcol a:hover{color:#fff;text-decoration:underline;text-underline-offset:4px}
 .copy{margin-top:48px;padding-top:22px;border-top:1px solid rgba(255,255,255,.14);font-size:.8rem;color:rgba(255,255,255,.55)}
