@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8">
+<title>会社案内 見開き — 候補3 Photo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Shippori+Mincho+B1:wght@600;700;800&display=swap">
+<link rel="stylesheet" href="shared.css">
+<style>
+  .c3 .cover{padding:0}
+  .c3 .cover .photo{position:absolute;left:0;right:0;top:0;height:178mm}
+  .c3 .cover .photo img{width:100%;height:100%;object-fit:cover;object-position:40% 50%}
+  .c3 .cover .photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,28,82,.35),transparent 30%)}
+  .c3 .cover .wave{position:absolute;left:0;top:150mm;width:100%;height:30mm;z-index:1}
+  .c3 .cover .top{position:absolute;left:14mm;right:14mm;top:13mm;display:flex;justify-content:space-between;align-items:center;z-index:2}
+  .c3 .cover .top .logo{background:#fff;border-radius:var(--r-m);padding:2.4mm 3.8mm}
+  .c3 .cover .kind{margin-right:28mm;color:#fff;text-align:right;font:700 6.2pt/1.6 var(--f-body);letter-spacing:.26em;text-shadow:0 .4mm 2mm rgba(0,0,0,.35)}
+  .c3 .cover .kind b{display:block;font:800 13pt/1.2 var(--f-head);letter-spacing:.3em}
+  .c3 .cover .txt{position:absolute;left:14mm;right:14mm;top:182mm;z-index:2}
+  .c3 .cover h1{font-size:27pt;line-height:1.45;margin:4mm 0 4mm}
+  .c3 .cover .lead{font-size:9.6pt;line-height:1.95;color:var(--ink);max-width:170mm}
+  .c3 .cover .pills{display:flex;flex-wrap:wrap;gap:1.8mm;margin-top:6mm}
+  .c3 .cover .svcline{position:absolute;left:14mm;right:14mm;bottom:13mm;display:grid;grid-template-columns:repeat(4,1fr);border-top:.3mm solid var(--navy);z-index:2}
+  .c3 .cover .svcline div{padding:3mm 2mm 0 0}
+  .c3 .cover .svcline span{display:block;font:800 7pt/1 var(--f-head);color:var(--red);letter-spacing:.06em}
+  .c3 .cover .svcline b{display:block;font:700 8pt/1.4 var(--f-head);color:var(--navy);margin-top:1.4mm}
+  .c3 .reddot{display:inline-block;width:2.4mm;height:2.4mm;border-radius:50%;background:var(--red);margin-left:1.6mm;vertical-align:.4mm}
+
+  .c3 .back{background:var(--tint);padding:15mm 14mm 13mm}
+  .c3 .head{display:grid;grid-template-columns:1fr 58mm;gap:6mm;align-items:start}
+  .c3 .head .ph{width:58mm;height:58mm;border-radius:50%;border:1.6mm solid #fff;box-shadow:var(--sh1)}
+  .c3 .quote{font:800 17pt/1.5 var(--f-head);color:var(--navy);margin-top:6mm;letter-spacing:.04em}
+  .c3 .who{font-size:8.73pt;color:var(--muted);margin-top:2.5mm}.c3 .who b{font:700 11pt var(--f-head);color:var(--ink);margin:0 2mm 0 1.5mm}
+  .c3 .career{display:flex;flex-wrap:wrap;gap:1.6mm;margin-top:3.5mm}
+  .c3 .career li{background:#fff;border:.25mm solid var(--line);border-radius:99mm;padding:1.2mm 3mm;font-size:7.55pt;color:var(--muted)}
+  .c3 .career b{color:var(--navy);margin-right:1.4mm}
+  .c3 .msg{margin-top:7mm}.c3 .msg p{font-size:9pt;line-height:2;color:var(--ink);text-indent:1em;margin-bottom:1.6mm;break-inside:avoid}
+  .c3 .lower{margin-top:auto;display:grid;grid-template-columns:1fr 1fr;gap:6mm}
+  .c3 .lower h3{font-size:9pt;margin-bottom:2.4mm}
+  .c3 .lower .dl dt,.c3 .lower .dl dd{font-size:8.38pt;padding:1.6mm 0}
+  .c3 .ct{background:#fff;border-radius:var(--r-l);padding:5mm;box-shadow:var(--sh1)}
+  .c3 .ct ul{display:grid;gap:1.2mm}
+  .c3 .ct li{font-size:8.38pt;line-height:1.5}
+  .c3 .ct li span{display:block;font:700 5.6pt/1.2 var(--f-body);letter-spacing:.2em;color:var(--mid)}
+  .c3 .ct .row{display:flex;gap:3mm;margin-top:3mm;align-items:flex-end}
+  .c3 .ct .map{flex:1;height:21mm;border-radius:var(--r-s);overflow:hidden}.c3 .ct .map img{width:100%;height:100%;object-fit:cover}
+  .c3 .ct .qr{border:.25mm solid var(--line)}
+
+  .c3 .para{clip-path:polygon(7% 0,100% 0,93% 100%,0 100%)}
+  .c3 .inl{padding:15mm 12mm 13mm 14mm}
+  .c3 .mhead{display:grid;grid-template-columns:1fr 78mm;gap:5mm;align-items:end}
+  .c3 .mhead .ph{height:50mm}
+  .c3 .mgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:5mm;margin-top:6mm;border-top:.3mm solid var(--navy);padding-top:4mm}
+  .c3 .mgrid .n{font:800 7pt/1 var(--f-head);color:var(--red);letter-spacing:.08em}
+  .c3 .mgrid h3{font-size:9.8pt;margin:1.6mm 0 1.4mm}.c3 .mgrid p{font-size:8.61pt;line-height:1.8}
+  .c3 .wgrid{display:grid;grid-template-columns:1fr 1fr;gap:4.5mm;margin-top:6mm}
+  .c3 .wgrid li{position:relative;padding:13mm 5mm 5.5mm}
+  .c3 .wgrid .bignum{position:absolute;right:4mm;top:2.5mm;font-size:30pt}
+  .c3 .wgrid .k{font:700 5.8pt/1 var(--f-body);letter-spacing:.22em;color:var(--mid);position:absolute;left:4.6mm;top:5mm}
+  .c3 .wgrid h3{font-size:9.6pt;margin-bottom:1.4mm}.c3 .wgrid p{font-size:8.38pt;line-height:1.78}
+  .c3 .inr{padding:15mm 14mm 13mm 12mm}
+  .c3 .zz{display:grid;gap:4.5mm;margin-top:6mm}
+  .c3 .zz article{display:grid;grid-template-columns:62mm 1fr;gap:5mm;align-items:center}
+  .c3 .zz article:nth-child(even){grid-template-columns:1fr 62mm}
+  .c3 .zz article:nth-child(even) .ph{order:2}
+  .c3 .zz .ph{height:36mm}
+  .c3 .zz .lab{font:800 7pt/1 var(--f-head);color:var(--red);letter-spacing:.08em}
+  .c3 .zz h3{font-size:10.4pt;margin:1.4mm 0 .2mm}.c3 .zz .en{font:600 6pt var(--f-body);letter-spacing:.08em;color:var(--light);margin-bottom:1.2mm}
+  .c3 .zz p{font-size:8.61pt;line-height:1.75}
+  .c3 .tl{position:relative;margin-top:auto;display:grid;grid-template-columns:repeat(3,1fr);gap:5mm;background:var(--tint);border-radius:var(--r-l);padding:6mm 6mm 6mm}
+  .c3 .tl .node{width:6mm;height:6mm;font-size:0;margin-bottom:2.4mm;position:relative;z-index:1}
+  .c3 .tl h3{font-size:8.8pt;margin:1.6mm 0 1mm}.c3 .tl p{font-size:8.02pt;line-height:1.7}
+  </style>
+</head><body>
+<div class="c3">
+<section class="spread">
+  <div class="spread-label">候補3 PHOTO ・ 外面（裏表紙 ｜ 表紙）</div>
+  
+  <div class="pg back">
+    <div class="head">
+      <div>
+        <p class="eyebrow">Message</p>
+        <h2>代表者メッセージ<small>CEO'S PROFILE &amp; MESSAGE</small></h2>
+        <p class="quote">“縁を繋ぎ、可能性を広げる。”</p>
+        <p class="who">代表取締役<b>角谷 寛人</b>Hiroto Kadoya</p>
+      </div>
+      <div class="ph"><img src="assets/ceo.jpg" alt="" style="object-position:50% 25%"></div>
+    </div>
+    <ul class="career"><li><b>東京外国語大学</b>英語専攻 卒業</li><li><b>春日部共栄高校</b>英語科主任・進路指導</li><li><b>三菱製紙</b>海外営業・経営企画</li><li><b>本田技研工業</b>事業企画・海外営業</li></ul>
+    <div class="msg"><p>学生時代からグローバルな視点を重視しながら、教育現場（進路指導）および大手製造業で海外営業・経営企画の経験を積み、英語×海外×人との繋がりをキャリアの軸として歩んできました。</p><p>転勤をきっかけに浜松市内の多様な社会や製造業の実態を知りました。少子高齢化の深刻さ、外国人労働者の受け入れ体制が民間や地域社会の側にも整っていないことは明らかです。</p><p>そこで多文化共生という課題に取り組んできた浜松市で、外国の方々が安心・活躍できる環境整備と、企業の社内活性化・海外市場へのアクセスを浜松の地から強力に推進してまいります。</p></div>
+    <div class="lower">
+      <div><h3>会社概要</h3><dl class="dl"><dt>会社名</dt><dd>エンパワー＆リンク株式会社<br>Empower & Link Co., Ltd.</dd><dt>代表取締役</dt><dd>角谷 寛人（Hiroto Kadoya）</dd><dt>設立</dt><dd>2025年4月</dd><dt>資本金</dt><dd>500万円</dd><dt>許認可</dt><dd>有料職業紹介事業者（許可番号：22-ユ-300927）</dd></dl></div>
+      <div class="ct"><h3>お問い合わせ</h3><ul>
+  <li><span>TEL</span>070-6616-0410</li>
+  <li><span>MAIL</span>h.kadoya@empowerandlink.com</li>
+  <li><span>ADDRESS</span>〒430-0931 静岡県浜松市中央区尾張町124-6<br>浜松士業ビル 4階E号室</li>
+  <li><span>ACCESS</span>JR浜松駅から徒歩10分<br>遠鉄電車「新浜松駅」から徒歩8分</li></ul>
+        <div class="row"><div class="map"><img src="assets/map.png" alt=""></div><div class=""><div class="qr"><img src="assets/qr-hp.png" alt=""></div><p class="qrcap">会社HP</p></div><div class=""><div class="qr"><img src="assets/qr-video.png" alt=""></div><p class="qrcap">会社動画</p></div></div>
+      </div>
+    </div>
+  </div>
+  <div class="pg cover">
+    <div class="photo"><img src="assets/fuji.jpg" alt=""></div>
+    <svg class="wave" viewBox="0 0 210 30" preserveAspectRatio="none">
+      <path d="M0,14 C35,4 70,4 105,13 S175,24 210,10 V30 H0 Z" fill="#fff"/>
+      <path d="M0,14 C35,4 70,4 105,13 S175,24 210,10" fill="none" stroke="#93BFE6" stroke-width=".5"/>
+      <path d="M0,17 C35,7 70,7 105,16 S175,27 210,13" fill="none" stroke="#427BC0" stroke-width=".45"/>
+      <path d="M0,20 C35,10 70,10 105,19 S175,30 210,16" fill="none" stroke="#173993" stroke-width=".4"/>
+    </svg>
+    <div class="top">
+  <div class="logo">
+    <img src="assets/logo.png" alt="">
+    <div><b>エンパワー＆リンク株式会社</b><span>Empower & Link Co., Ltd.</span></div>
+  </div><p class="kind"><b>会社案内</b>COMPANY PROFILE</p></div>
+    <div class="txt">
+      <p class="eyebrow">人材紹介 · 言語サービス · ICTソリューション</p>
+      <h1>日本と世界を<span class="hl">繋ぎ</span>、<br>活力ある社会を創造する<span class="reddot"></span></h1>
+      <p class="lead">外国人材の採用支援から言語サービス・ICT活用まで、企業の成長と多文化共生社会の実現を一貫してサポートします。</p>
+      <div class="pills"><span class="pill">有料職業紹介事業者</span><span class="pill">外国人材対応</span><span class="pill">通訳・翻訳</span><span class="pill">オンライン教育</span><span class="pill">オフショア開発</span><span class="pill">AI導入支援</span></div>
+    </div>
+    <div class="svcline"><div><span>01</span><b>職業・人材紹介</b></div><div><span>02</span><b>英語教育</b></div><div><span>03</span><b>日本語教育</b></div><div><span>04</span><b>IT・AIソリューション</b></div></div>
+  </div>
+  <div class="fold"></div>
+</section>
+<section class="spread">
+  <div class="spread-label">候補3 PHOTO ・ 中面（P2 ｜ P3）</div>
+  
+  <div class="pg inl">
+    <div class="mhead">
+      <div><p class="eyebrow">Mission Statement</p><h2>3つの理念で、<br><span class="hl">人と企業</span>をつなぐ<small>経営理念</small></h2></div>
+      <div class="ph para"><img src="assets/mission.jpg" alt=""></div>
+    </div>
+    <div class="mgrid"><div><span class="n">01</span><h3>働く人の夢を実現</h3><p>優秀な求職者のニーズに合わせた求人をマッチングし、入社後の定着まで一貫したサポートの提供を通じて、働く人の夢の実現を支えます。</p></div><div><span class="n">02</span><h3>日本企業の活性化</h3><p>IT・AI活用で東南アジアをはじめ、在日の優秀な外国人材を日本企業と繋ぎ、深刻な人手不足の解消を目指します。</p></div><div><span class="n">03</span><h3>多文化社会の創造</h3><p>外国人材の職場での定着サポートを通じて、異なる背景を持つ人々が互いに尊重し合える豊かな社会の構築を目指します。</p></div></div>
+    <p class="eyebrow" style="margin-top:9mm">Why Choose Us</p>
+    <h2>選ばれる<span class="hl">4つの理由</span><small>選ばれる理由</small></h2>
+    <ul class="wgrid"><li class="card"><span class="k">REASON</span><span class="bignum">01</span><h3>「つなぐ力」に基づくマッチング</h3><p>代表の角谷は、教職（進路指導）・グローバル企業（海外営業・経営企画）を経て身につけた「聞く力」「立場の違いを理解する力」「繋げる力」を基盤に、条件だけに依らない、納得感のあるマッチングを実現します。</p></li><li class="card"><span class="k">REASON</span><span class="bignum">02</span><h3>言語教育による定着支援</h3><p>英語・日本語教育を通して、求職者の方を企業様に紹介して終わりではなく、キャリアアップ・就業後のコミュニケーション支援まで見据えた体制を整えています。採用後の継続フォローで長期的な定着を実現します。</p></li><li class="card"><span class="k">REASON</span><span class="bignum">03</span><h3>全国ネットワークとの連携</h3><p>静岡県内専門学校（2校）と提携し、技人国対応の人材をご紹介します。さらに全国をカバーする人材エージェントプラットフォームにも加盟し、高い日本語能力（N2）を持つ人材を日本企業様のニーズに合わせて提案します。</p></li><li class="card"><span class="k">REASON</span><span class="bignum">04</span><h3>AI活用による省力化支援</h3><p>人材不足の課題に向けて、人材紹介だけでなくAI面接やオフショア開発など、最新技術や直接雇用に依らない課題解決を目指します。御社の業務課題を捉え、費用やリスクを抑えた最適なソリューションを提案します。</p></li></ul>
+  </div>
+  <div class="pg inr">
+    <p class="eyebrow">Our Services</p>
+    <h2>4つの事業で、<span class="hl">企業と人材</span>をつなぐ<small>事業内容</small></h2>
+    <div class="zz"><article><div class="ph para"><img src="assets/service1.jpg" alt=""></div><div><span class="lab">SERVICE 01</span><h3>職業・人材紹介事業</h3><p class="en">Recruitment & Job Matching</p><p>スリランカ・ミャンマー・インドネシア等の優秀な特定技能・高度専門職人材をご紹介。ミスマッチを防ぐ丁寧な事前マッチングと、渡航・入社後の定着まで一貫した支援を提供します。</p></div></article><article><div class="ph para"><img src="assets/service2.jpg" alt=""></div><div><span class="lab">SERVICE 02</span><h3>英語教育事業</h3><p class="en">English Communication</p><p>グローバルに活躍する社会人・学生向けのビジネス英語・TOEIC対策指導。オンライン受講にも対応し、多国籍環境や海外取引で即戦力となる発信力を育成します。</p></div></article><article><div class="ph para"><img src="assets/service3.jpg" alt=""></div><div><span class="lab">SERVICE 03</span><h3>日本語教育事業</h3><p class="en">Japanese Language Education</p><p>就労現場に特化した実用的な日本語教育・JLPT対策を提供。英語・ミャンマー語対応スタッフによる母国語相談体制を完備し、スムーズな現場適応と定着率向上を実現します。</p></div></article><article><div class="ph para"><img src="assets/service4.jpg" alt=""></div><div><span class="lab">SERVICE 04</span><h3>IT・AIソリューション事業</h3><p class="en">IT & AI Solutions</p><p>企業の人手不足解消と業務変革を推進。AI面接ツール・クラウド導入支援、プログラミングやCAD等の専門技術を持つ高度IT人材のマッチングまで包括的に支援します。</p></div></article></div>
+    <div class="tl" data-river="h" data-amp="0" data-spread="1.2">
+      <div><div class="node"></div><span class="chip">日本 × ネパール</span><h3>IT・オフショアサービス</h3><p>渋谷のIT企業様へネパールの大手システム会社のエンジニアを紹介し、開発プロジェクトを支援。日本語でのコミュニケーションはもちろん、日本のカレンダー・勤務時間に合わせた対応も可能です。</p></div><div><div class="node"></div><span class="chip">浜松 × 首都圏</span><h3>人材教育・UIJターン支援</h3><p>弊社講師が浜松未来総合専門学校で「人的マネージメント（QC検定4級教育）」の授業を担当。浜松市主催の都内イベントにも参加し、首都圏の学生・社会人のUIJターン就職を支援。</p></div><div><div class="node fill"></div><span class="chip">ミャンマー・フィリピン</span><h3>現場通訳・研修サポート</h3><p>静岡県警西部免許センターでの外免切替面接通訳（ミャンマー人建設作業員向け）や、柏崎刈羽原子力発電所での特定技能作業員向け入所前研修通訳（フィリピン人向け）を担当。</p></div>
+    </div>
+  </div>
+  <div class="fold"></div>
+</section></div>
+
+<script>
+function drawRivers(){
+  const COL=['#173993','#427BC0','#93BFE6'];
+  document.querySelectorAll('[data-river]').forEach(box=>{
+    box.querySelectorAll(':scope > svg.river').forEach(s=>s.remove());
+    const br=box.getBoundingClientRect();
+    const pts=[...box.querySelectorAll('.node')].map(n=>{const r=n.getBoundingClientRect();return [r.left-br.left+r.width/2,r.top-br.top+r.height/2]});
+    if(pts.length<2)return;
+    const dir=box.dataset.river, amp=Number(box.dataset.amp||(dir==='v'?9:5)), spread=Number(box.dataset.spread||3);
+    const cols=(box.dataset.colors||'').split(',').filter(Boolean);
+    const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');
+    svg.setAttribute('class','river');svg.setAttribute('width',br.width);svg.setAttribute('height',br.height);
+    svg.style.cssText='position:absolute;left:0;top:0;overflow:visible;z-index:0;pointer-events:none';
+    [0,1,2].forEach(s=>{
+      const off=(s-1)*spread;let d='';
+      pts.forEach((p,i)=>{
+        const x=p[0]+(dir==='v'?off:0), y=p[1]+(dir==='h'?off:0);
+        if(i===0){d='M'+x+','+y;return}
+        const a=pts[i-1], sign=(i%2?1:-1);
+        if(dir==='v'){
+          const ax=a[0]+off, my=(a[1]+y)/2, k=(y-a[1])*.5;
+          d+=' C'+ax+','+(a[1]+k*.6)+' '+(ax+sign*amp)+','+(my-k*.35)+' '+(ax+sign*amp)+','+my;
+          d+=' S'+x+','+(y-k*.6)+' '+x+','+y;
+        }else{
+          const ay=a[1]+off, mx=(a[0]+x)/2, k=(x-a[0])*.5;
+          d+=' C'+(a[0]+k*.6)+','+ay+' '+(mx-k*.35)+','+(ay+sign*amp)+' '+mx+','+(ay+sign*amp);
+          d+=' S'+(x-k*.6)+','+y+' '+x+','+y;
+        }
+      });
+      const path=document.createElementNS('http://www.w3.org/2000/svg','path');
+      path.setAttribute('d',d);path.setAttribute('stroke',cols[s]||COL[s]);path.setAttribute('stroke-width',[1.9,1.6,1.3][s]);
+      svg.appendChild(path);
+    });
+    box.prepend(svg);
+  });
+}
+(document.fonts?document.fonts.ready:Promise.resolve()).then(()=>requestAnimationFrame(drawRivers));
+addEventListener('resize',drawRivers);
+</script>
+</body></html>

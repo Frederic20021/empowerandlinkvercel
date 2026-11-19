@@ -43,3 +43,6 @@ next-env.d.ts
 
 # extra local build dirs
 /.next-*/
+
+# generated 見開き PDFs/previews (rebuild: node print/mihiraki/build.mjs)
+/print/mihiraki/output/
