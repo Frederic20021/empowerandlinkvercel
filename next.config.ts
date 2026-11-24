@@ -30,6 +30,7 @@ const nextConfig: NextConfig = {
   // Lets several local builds run side by side (e.g. NEXT_DIST_DIR=.next-a). Defaults to .next.
   distDir: process.env.NEXT_DIST_DIR || ".next",
   experimental: {
+    agentUpgrade: "security",
     globalNotFound: true,
   },
   async redirects() {
