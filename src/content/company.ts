@@ -67,7 +67,7 @@ export const companyInfo = {
       "value": "500万円"
     },
     {
-      "label": "設立",
+      "label": "設立年月",
       "value": "2025年4月"
     },
     {
